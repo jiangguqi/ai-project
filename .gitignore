@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# dl/checkpoint.pt（约 7.4 MB）纳入仓库，保证 clone 后可直接推理演示；
+# 训练用合成图片与测试图片体积很小，同样纳入仓库以保证可复现。
+.venv/
+*.log
+.DS_Store

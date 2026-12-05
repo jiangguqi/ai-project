@@ -1,0 +1,126 @@
+{
+  "01_heart_transparent.png": {
+    "resampled_pixels": 952,
+    "mapped_codes_top": [
+      "F4"
+    ],
+    "ai_suggested_k": 1,
+    "expected_codes": [
+      "F4"
+    ],
+    "all_expected_hit": true
+  },
+  "02_cat_4colors.png": {
+    "resampled_pixels": 1437,
+    "mapped_codes_top": [
+      "H2",
+      "H7",
+      "H16",
+      "M15",
+      "H9",
+      "H14",
+      "H6",
+      "E12",
+      "H5",
+      "H3",
+      "A8",
+      "H1"
+    ],
+    "ai_suggested_k": 4,
+    "expected_codes": [
+      "H7",
+      "H2",
+      "E12",
+      "A8"
+    ],
+    "all_expected_hit": true
+  },
+  "03_four_blocks.png": {
+    "resampled_pixels": 2704,
+    "mapped_codes_top": [
+      "B8",
+      "C7",
+      "F4",
+      "A8",
+      "C20",
+      "F3",
+      "A26",
+      "F12",
+      "A5",
+      "F25",
+      "A20"
+    ],
+    "ai_suggested_k": 4,
+    "expected_codes": [
+      "F4",
+      "A8",
+      "C7",
+      "B8"
+    ],
+    "all_expected_hit": true
+  },
+  "04_rainbow_gradient.png": {
+    "resampled_pixels": 2704,
+    "mapped_codes_top": [
+      "D7",
+      "G19",
+      "A6",
+      "A26",
+      "B7",
+      "C6",
+      "C7",
+      "D18",
+      "F25",
+      "F13",
+      "A4",
+      "B29"
+    ],
+    "ai_suggested_k": 5,
+    "expected_codes": null,
+    "all_expected_hit": null
+  },
+  "05_pixel_landscape.png": {
+    "resampled_pixels": 2704,
+    "mapped_codes_top": [
+      "C21",
+      "B12",
+      "B32",
+      "H2",
+      "H21",
+      "F4",
+      "C26",
+      "A8",
+      "H1",
+      "G7",
+      "C23",
+      "C13"
+    ],
+    "ai_suggested_k": 6,
+    "expected_codes": null,
+    "all_expected_hit": null
+  },
+  "06_panda_blue_bg.png": {
+    "resampled_pixels": 2704,
+    "mapped_codes_top": [
+      "C21",
+      "H2",
+      "H7",
+      "H1",
+      "H5",
+      "H6",
+      "H9",
+      "H16",
+      "M15",
+      "H20",
+      "H3",
+      "C13"
+    ],
+    "ai_suggested_k": 3,
+    "expected_codes": [
+      "H7",
+      "H2",
+      "C21"
+    ],
+    "all_expected_hit": true
+  }
+}

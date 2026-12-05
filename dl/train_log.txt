@@ -1,0 +1,22 @@
+训练图片数: 40 | 设备: cpu | 每个 epoch 批次数: 5
+epoch 001/20  loss=0.10478
+epoch 002/20  loss=0.03479
+epoch 003/20  loss=0.01970
+epoch 004/20  loss=0.01717
+epoch 005/20  loss=0.01466
+epoch 006/20  loss=0.01405
+epoch 007/20  loss=0.01420
+epoch 008/20  loss=0.01702
+epoch 009/20  loss=0.01251
+epoch 010/20  loss=0.01345
+epoch 011/20  loss=0.01328
+epoch 012/20  loss=0.01243
+epoch 013/20  loss=0.01321
+epoch 014/20  loss=0.00911
+epoch 015/20  loss=0.01112
+epoch 016/20  loss=0.01070
+epoch 017/20  loss=0.00972
+epoch 018/20  loss=0.01347
+epoch 019/20  loss=0.01277
+epoch 020/20  loss=0.01055
+模型已保存到 dl\checkpoint.pt
