@@ -3,6 +3,8 @@
 > 老师要求：项目完成后，把**项目报告、完整代码、最终 AI 项目演示（Demo）**上传到自己的 GitHub 仓库；学委邮箱**只收报告文件 + 报告里的 GitHub 仓库链接**，链接写在项目报告里即可，不用发代码。
 >
 > 本指南把这件事拆成可以照着做的步骤。全程大约 10～15 分钟，不需要懂 Git 也能完成（用「方式 A：网页上传」）。
+>
+> **本项目的实际仓库：** `https://github.com/jiangguqi/perler-bead-pattern-converter`（Public，分支 `main`，已上传 86 个文件，已开启 GitHub Pages）。**在线 Demo：** `https://jiangguqi.github.io/perler-bead-pattern-converter/`。下文命令中的 `mard221-bead-pattern` 是示例仓库名，照抄时请把 `<你的用户名>/仓库名` 换成实际地址。
 
 ---
 
@@ -193,3 +195,22 @@ GitHub 仓库链接：https://github.com/<你的用户名>/mard221-bead-pattern
 
 **Q：报告里那些实验数字是真实的吗？**
 是。由 `dl/train.py` 训练（40 张合成图、20 轮、最终 loss 0.01055）和 `dl/evaluate.py` 评估得出，日志在 `dl/train_log.txt`，机器可读数值在 `data/eval/metrics.json` 与 `metrics_real.json`，对比图在 `data/eval/`，可用报告第 8 节的命令完整复现。
+
+**Q：GitHub 打不开，浏览器报 `ERR_CONNECTION_TIMED_OUT` 怎么办？**
+先别急，这通常不是 GitHub 挂了，也不是网络被断，而是**本机代理配置**或链路临时抽风。2026-12-06 在本机的实测记录：
+
+- `ping github.com` 通（约 220 ms、0 丢包），`api.github.com` 返回 200；
+- 换公共 DNS（223.5.5.5）解析结果和校园 DNS 一致（均为 `20.6.7.17`）→ **DNS 没问题，改 DNS 是白费功夫**；
+- 走本地代理时 `github.com`、`/new`、`/login` 全部超时 10 秒；
+- **绕过代理直连**：`github.com/new` 1.3 秒返回 302、`/login` 返回 200、`raw.githubusercontent.com` 0.6 秒返回 301。
+
+按下面顺序试，命中率从高到低：
+
+1. **关掉代理**：Windows「设置 → 网络和 Internet → 代理」，把「手动设置代理 / 使用代理服务器」关掉；或 `Win+R` 输入 `inetcpl.cpl` → 「连接」→「局域网设置」→ 取消「为 LAN 使用代理服务器」。Chrome 也可从「设置 → 系统 → 打开计算机的代理设置」跳过去。若确实在用代理软件，先确认它正常运行——**不要在不明代理里输入 GitHub 账号密码**。
+2. **换网络**：开手机热点连一下，换一条运营商线路常常立刻就能打开。
+3. **刷新 / 隔几分钟再试**：主站时好时坏，同一台机器第一次测超时、第二次就 200 了。
+4. **直接输 `https://github.com/new`**，不必先加载首页。
+5. 命令行自检（Git Bash）：`curl -I -m 10 --noproxy '*' https://github.com/new`，返回 `HTTP 302` 说明直连正常。
+6. 网页能开但上传 86 个文件总断：改用第三节的 `git push`，命令行走直连通常比网页拖拽更稳。
+
+若长时间仍打不开，把项目包 `mard221-bead-pattern-upload.zip` 拷到能联网的设备上传即可；报告里的链接按第五节后补。
