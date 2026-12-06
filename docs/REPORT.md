@@ -2,6 +2,8 @@
 
 > **GitHub 仓库链接（报告 + 完整代码 + Demo）：** https://github.com/jiangguqi/perler-bead-pattern-converter
 >
+> **在线 Demo（GitHub Pages）：** https://jiangguqi.github.io/perler-bead-pattern-converter/
+>
 > 按课程要求，项目报告、完整代码与最终 AI 项目演示（Demo）均放在同一个 GitHub 仓库中；本文件即提交给学委的报告文件，仓库链接直接写在报告里，**不另行发送代码**。
 
 ## 0. 提交材料对照（按课程要求）
@@ -145,7 +147,7 @@ python -m http.server 8000
 
 然后访问 `http://localhost:8000`。
 
-此外，本项目是纯静态网页，若按 `docs/SUBMISSION_GUIDE.md` 在 GitHub 仓库中开启 **GitHub Pages**，即可通过 `https://<你的用户名>.github.io/mard221-bead-pattern/` 直接在线打开 Demo，老师与学委无需安装任何环境、无需本地起服务即可体验；该链接请一并填入本页顶部。
+此外，本项目是纯静态网页，仓库已开启 **GitHub Pages**，可直接通过 `https://jiangguqi.github.io/perler-bead-pattern-converter/` 在线打开 Demo，老师与学委无需安装任何环境、无需本地起服务即可体验。
 
 操作流程：上传图片（或点「加载示例图」）→ 选择尺寸预设或自定义宽高 → 选颜色匹配方式与色号数量（默认 AI 自动识别，也可选 8 / 16 / 32 色或自定义）→ 调整亮度饱和度、可选去背景 → 生成图纸 → 若个别色号不准，点色号用量的「替换」全局换色或点格子单独换色 → 导出 PNG / CSV 或打印。页面右上角可一键切换星露谷像素风主题（淡蓝到淡绿的草地配色，纯视觉，不影响图纸参数）。
 
